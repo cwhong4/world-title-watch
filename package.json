@@ -1,0 +1,15 @@
+{
+  "name": "dsh-world-title-watch",
+  "version": "0.1.0",
+  "description": "DSH 插件：你把某个对话的标题改成日期，那一段就自动变成日记记下来；改回普通名字，记录自动删掉。",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "diary", "memory", "world"],
+  "type": "module",
+  "main": "index.mjs",
+  "exports": { ".": "./index.mjs", "./package.json": "./package.json" },
+  "files": ["index.mjs", "daemon.mjs", "install.sh", "cordis.patch.yml", "README.md"],
+  "license": "MIT",
+  "author": "cwhong4",
+  "repository": { "type": "git", "url": "git+https://github.com/cwhong4/world-title-watch.git" },
+  "homepage": "https://github.com/cwhong4/world-title-watch#readme",
+  "engines": { "node": ">=22" }
+}
