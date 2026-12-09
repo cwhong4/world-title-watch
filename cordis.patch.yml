@@ -1,0 +1,10 @@
+# dsh-world-title-watch —— 标准 DSH 插件自带的挂载声明
+#
+#   dsh plugin --profile web add link:/path/to/world-title-watch
+#   dsh plugin --profile web add dsh-world-title-watch     # 发布到 npm 之后
+#
+# 或者直接跑 ./install.sh。
+
+- insert:
+    - id: world-title-watch
+      name: dsh-world-title-watch
